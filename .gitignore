@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vercel
+shots
+.pw-browsers
+public/icons/
+public/favicon.svg
