@@ -1,0 +1,35 @@
+{
+  "name": "opening-book",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Opening Book - a calm, book-styled chess opening trainer. Offline PWA, no backend.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "node scripts/make-icons.mjs && tsc --noEmit -p tsconfig.json && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 3000",
+    "test": "tsx scripts/verify.ts",
+    "e2e": "PLAYWRIGHT_BROWSERS_PATH=.pw-browsers node scripts/e2e.mjs",
+    "icons": "node scripts/make-icons.mjs"
+  },
+  "dependencies": {
+    "@fontsource/caveat": "^6.0.0",
+    "@fontsource/eb-garamond": "^6.0.0",
+    "@fontsource/im-fell-english": "^6.0.0",
+    "chess.js": "^1.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.16",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.6",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}
